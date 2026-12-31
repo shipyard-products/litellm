@@ -1,3 +1,4 @@
+# Scheduled and manual runs publish reports; pull requests validate the workflow.
 name: Weekly Static Audit
 
 'on':
